@@ -35,7 +35,7 @@ is missing: an install tries it so.
 
 In Mercurius each mailbox is an entry of `.mcp.json`; `mercurius.mcp.json` holds the install plan (`composer install
 --no-dev`, then `php ${INSTALL_DIR}/bin/mail-mcp-stdio`). The agent's core checks that the host of the mailbox does not
-lead into an internal network and asks the keeper of the mailbox before a letter goes.
+lead into an internal network and asks the holder of the mailbox before a letter goes.
 
 ## Checks
 

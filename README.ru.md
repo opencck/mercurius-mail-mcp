@@ -3,7 +3,7 @@
 # mercurius-mail-mcp
 
 Сервер [MCP](https://modelcontextprotocol.io) со своим асинхронным клиентом IMAP и SMTP на [AMPHP](https://amphp.org).
-Часть [Меркурия](https://github.com/opencck/mercurius), годится и сам по себе.
+Часть [Меркуриуса (Меркурия)](https://github.com/opencck/mercurius), годится и сам по себе.
 
 Инструменты:
 
@@ -35,7 +35,7 @@ SMTP на 587 и 25 — через STARTTLS. Каждая строка stdin —
 `ping`), каждый ответ — строка stdout. Без хоста сервер запускается и отдаёт список инструментов, а каждый вызов
 говорит, чего не хватает: так его пробует установка.
 
-В Меркурии каждый ящик — запись `.mcp.json`; в `mercurius.mcp.json` — план установки (`composer install --no-dev`,
+В Меркуриусе каждый ящик — запись `.mcp.json`; в `mercurius.mcp.json` — план установки (`composer install --no-dev`,
 затем `php ${INSTALL_DIR}/bin/mail-mcp-stdio`). Ядро агента проверяет, что хост ящика не ведёт во внутреннюю сеть, и
 спрашивает хозяина ящика перед отправкой письма.
 

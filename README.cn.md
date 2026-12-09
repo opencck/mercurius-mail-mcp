@@ -30,7 +30,7 @@ SMTP 在 587 和 25 端口使用 STARTTLS。stdin 的每一行是一个 JSON-RPC
 `ping`），每个回答是 stdout 的一行。没有主机时服务器照常启动并列出工具，每次调用会说明缺少什么：安装时就是这样试运行的。
 
 在 Mercurius 中，每个邮箱是 `.mcp.json` 中的一个条目；`mercurius.mcp.json` 中是安装计划（`composer install --no-dev`，
-然后 `php ${INSTALL_DIR}/bin/mail-mcp-stdio`）。智能体内核会检查邮箱主机不指向内部网络，并在发信前询问邮箱的所有者。
+然后 `php ${INSTALL_DIR}/bin/mail-mcp-stdio`）。智能体内核会检查邮箱主机不指向内部网络，并在发信前询问邮箱的持有者。
 
 ## 检查
 
